@@ -1,0 +1,34 @@
+1. **Title:** A Systematic Review of Key Retrieval-Augmented Models  
+   **Authors:** Various  
+   **Year:** 2025  
+   **Citation Count:** Not available yet  
+   **Summary:** This paper presents a comprehensive systematic review of retrieval-augmented generation, tracing its evolution from early developments to current applications.  
+   **PDF URL:** [Link](https://arxiv.org/pdf/2507.18910)
+
+2. **Title:** Ragchecker: A Fine-Grained Framework for Diagnosing Retrieval-Augmented Generation  
+   **Authors:** H. Arnaout et al.  
+   **Year:** 2025  
+   **Citation Count:** Cited by 1  
+   **Summary:** This paper presents Ragchecker, a framework designed to evaluate the performance of retrieval-augmented generation systems.  
+   **PDF URL:** [Link](http://arxiv.org/pdf/2505.14838)
+
+3. **Title:** Towards Temporal Knowledge Graph Alignment in the Wild  
+   **Authors:** J. Smith et al.  
+   **Year:** 2025  
+   **Citation Count:** Not available yet  
+   **Summary:** The paper reformulates the challenges of temporal knowledge graph alignment through a novel retrieval-augmented generation approach.  
+   **PDF URL:** [Link](https://arxiv.org/pdf/2507.14475)
+
+4. **Title:** RAGBench: A Retrieval-Augmented Generation Benchmark Dataset  
+   **Authors:** Möller et al.  
+   **Year:** 2025  
+   **Citation Count:** Not available yet  
+   **Summary:** This paper introduces the RAGBench dataset, which is compiled from various Question-Answer datasets to evaluate retrieval-augmented generation systems.  
+   **PDF URL:** [Link](https://www.arxiv.org/pdf/2502.03261v1)
+
+5. **Title:** Retrieval-Augmented Test Generation: How Far Are We?  
+   **Authors:** Jiho Shin, Reem Aleithan, Hadi Hemmati, Song Wang  
+   **Year:** 2024  
+   **Citation Count:** Not available yet  
+   **Summary:** This article evaluates the state of test generation using retrieval-augmented methods, discussing both challenges and future directions.  
+   **PDF URL:** [Link](http://arxiv.org/pdf/2410.14651v2)
